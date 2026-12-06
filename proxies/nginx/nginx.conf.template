@@ -6,7 +6,7 @@ worker_rlimit_nofile 262144;
 error_log /tmp/error.log warn;
 
 events {
-    worker_connections 65536;
+    worker_connections 500000;
     use epoll;       # auto-detected on Linux, explicit for documentation
     multi_accept on; # drain the accept queue in one wakeup under bursts
 }
