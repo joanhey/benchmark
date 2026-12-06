@@ -2,7 +2,6 @@
 # envsubst template. 1 worker for the 1-CPU quota (`auto` counts host cores).
 # backendN resolves once at startup; origins are healthy by then (depends_on).
 worker_processes 1;
-worker_rlimit_nofile 262144;
 error_log /tmp/error.log warn;
 
 events {
