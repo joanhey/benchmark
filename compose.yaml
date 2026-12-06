@@ -22,7 +22,7 @@ x-proxy-common: &proxy-common
       soft: 1048576
       hard: 1048576
   tmpfs:
-      - /tmp:size=200M,mode=1777
+      - /tmp
   restart: "no"
   # All four members: a half-ready pool means refused connections.
   depends_on:
